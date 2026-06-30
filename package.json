@@ -1,0 +1,42 @@
+{
+  "name": "verse-ad-studio",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "postinstall": "prisma generate",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "node scripts/check.mjs",
+    "check:quick": "npm run typecheck && npm run lint && npm run test",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@ffmpeg/util": "^0.12.1",
+    "@prisma/client": "^6.19.3",
+    "@vercel/blob": "^2.5.0",
+    "@workos-inc/authkit-nextjs": "^4.1.4",
+    "kokoro-js": "^1.2.1",
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.10",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.9",
+    "husky": "^9.1.7",
+    "jsdom": "^25.0.1",
+    "prisma": "^6.19.3",
+    "tailwindcss": "^4.1.10",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.9"
+  }
+}
