@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { AuthKitProvider } from '@workos-inc/authkit-nextjs/components';
+import { isDemoMode } from '@/lib/demo';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&display=swap"
           rel="stylesheet"
         />
-        <AuthKitProvider>{children}</AuthKitProvider>
+        {isDemoMode() ? children : <AuthKitProvider>{children}</AuthKitProvider>}
       </body>
     </html>
   );

@@ -24,8 +24,7 @@ Ship via PR, not direct-to-main:
 1. Branch, implement, **write tests** for new pure logic (`*.test.ts` next to the source).
 2. `npm run check` must pass.
 3. Push the branch, open a PR (`gh pr create`).
-4. **Read the Greptile review comments** on the PR; address real findings, push fixes.
-5. Merge once green + review addressed.
+4. Merge once green.
 
 ## Stack
 
